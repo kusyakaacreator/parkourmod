@@ -10,5 +10,7 @@ public class ClientModEvents {
     @SubscribeEvent
     public static void registerKeys(RegisterKeyMappingsEvent event) {
         event.register(ParkourClientEvents.KICK_KEY);
+        event.register(ParkourClientEvents.DASH_KEY);
+        event.register(ParkourClientEvents.GRAPPLE_KEY);
     }
 }

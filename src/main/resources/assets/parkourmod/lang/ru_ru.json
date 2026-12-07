@@ -1,4 +1,6 @@
 {
   "key.categories.parkourmod": "Parkour Mod",
-  "key.parkourmod.kick": "Выбить окно ногой"
+  "key.parkourmod.kick": "Выбить окно ногой",
+  "key.parkourmod.dash": "Рывок",
+  "key.parkourmod.grapple": "Крюк-кошка (удерживать)"
 }

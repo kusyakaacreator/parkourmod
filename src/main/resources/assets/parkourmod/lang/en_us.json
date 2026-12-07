@@ -1,4 +1,6 @@
 {
   "key.categories.parkourmod": "Parkour Mod",
-  "key.parkourmod.kick": "Kick window"
+  "key.parkourmod.kick": "Kick window",
+  "key.parkourmod.dash": "Dash",
+  "key.parkourmod.grapple": "Grappling hook (hold)"
 }
